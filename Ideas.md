@@ -1,0 +1,12 @@
+# Sistema de importancia
+Algo que va a causar un orden de las posiciones, que cuando hay muchas donaciones  y muchas entregas esta posicion deberia ser mas alto en la lista y porque? Porque familia y amigos trabajan para encontrar esa persona, trabajan significa tambien que mejoran la pobularidad de nuestra pagina.
+
+# Recompensa
+Pienso que recompensa deberia ser en dos formas:
+* Dinero que fisicamente es colocado en nuestro recompensa cuenta y hay 100% garantía que busquedor va a ganar
+* Dinero declarado, es algo que los amigos y la familia declara que va a pagar cuando un busquedor encuentra esta persona
+(La segunda opcion es mejor para las familias que quieren compartir dinero, pero no tienen tanto que quieren ofrecer pero en caso de encuentro pueden alquilar dinero desde banco ) esta forma no tiene guarantia, y no se si es possible hacerlo seguro en una form facil
+
+# Seguir Camaras
+Libre herramienta donde la gente puede encontrar la vista de camaras de todos lugares y mirar y buscar a gente
+En todo visto deberia ser una informacion cuanto personas esta mirando lo, gracias de eso la gente puede siempre elejir el visto que tiene menos buscadores para colaboracion
