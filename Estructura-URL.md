@@ -16,7 +16,7 @@ quiero-regresar.mx/missing/detail/[id]/
 ## User
 quiero-regresar.mx/user/register
 
-quiero-regresar.mx/user/[id]
+quiero-regresar.mx/user/detail/[id]/
 
 quiero-regresar.mx/user/login
 
