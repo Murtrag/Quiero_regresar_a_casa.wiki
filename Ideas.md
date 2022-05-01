@@ -10,3 +10,6 @@ Pienso que recompensa deberia ser en dos formas:
 # Seguir Camaras
 Libre herramienta donde la gente puede encontrar la vista de camaras de todos lugares y mirar y buscar a gente
 En todo visto deberia ser una informacion cuanto personas esta mirando lo, gracias de eso la gente puede siempre elejir el visto que tiene menos buscadores para colaboracion
+
+# System Nagród
+Jezeli ktos sie udziela, albo wplaca kase regularnie, to bedzie mogl za zdobyte punkty wybierac fajne nagrody tj. czapki, koszulki, kamizelki itd ktore beda zachecac ludzi do bycia investygatorami
