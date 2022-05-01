@@ -9,9 +9,9 @@ quiero-regresar.mx/faq
 
 quiero-regresar.mx/person/list
 
-quiero-regresar.mx/person/list/<type>/
+quiero-regresar.mx/person/list/[type]/
 
-quiero-regresar.mx/person/detail/<id>/
+quiero-regresar.mx/person/detail/[id]/
 
 
 quiero-regresar.mx/user/registe
