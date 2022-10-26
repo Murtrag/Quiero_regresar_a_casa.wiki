@@ -11,7 +11,7 @@ quiero-regresar.mx/missing/list
 
 quiero-regresar.mx/missing/list?state=<state_name>&from=<start_date>&age=<age>&reward=…
 
-## Missing
+## Missing-record
 
 quiero-regresar.mx/missing/list/[type]/
 
