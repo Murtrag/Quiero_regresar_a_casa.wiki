@@ -13,9 +13,11 @@ quiero-regresar.mx/missing/list?state=<state_name>&from=<start_date>&age=<age>&r
 
 ## Missing-record
 
-quiero-regresar.mx/missing/list/[type]/
+quiero-regresar.mx/missing/detail/[id]/    //take more params
 
-quiero-regresar.mx/missing/detail/[id]/
+quiero-regresar.mx/missing/detail/[id]/remove/    //take more params
+
+quiero-regresar.mx/missing/detail/[id]/update/
 
 ## User
 quiero-regresar.mx/user/register
