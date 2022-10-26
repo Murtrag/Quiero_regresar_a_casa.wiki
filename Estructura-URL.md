@@ -6,8 +6,12 @@ quiero-regresar.mx/about_us
 
 quiero-regresar.mx/faq
 
-## missing
+## Missing-list
 quiero-regresar.mx/missing/list
+
+quiero-regresar.mx/missing/list?state=<state_name>&from=<start_date>&age=<age>&reward=…
+
+## Missing
 
 quiero-regresar.mx/missing/list/[type]/
 
