@@ -18,3 +18,6 @@ Jezeli ktos sie udziela, albo wplaca kase regularnie, to bedzie mogl za zdobyte 
 * http://caravanas.edomex.gob.mx/node/273#:~:text=Deber%C3%A1%20comunicarse%20a%20la%20Comisi%C3%B3n,B%C3%BAsqueda%20de%20Personas%20del%20Edom%C3%A9x.
 
 * https://www.gob.mx/cnb/articulos/presentan-plataforma-para-reportar-personas-desaparecidas-o-no-localizadas?idiom=es
+
+
+https://www.gob.mx/fgr/acciones-y-programas/fiscalia-especial-para-los-delitos-de-violencia-contra-las-mujeres-y-trata-de-personas
