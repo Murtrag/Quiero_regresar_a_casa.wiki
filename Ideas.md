@@ -14,6 +14,12 @@ En todo visto deberia ser una informacion cuanto personas esta mirando lo, graci
 # System Nagród
 Jezeli ktos sie udziela, albo wplaca kase regularnie, to bedzie mogl za zdobyte punkty wybierac fajne nagrody tj. czapki, koszulki, kamizelki itd ktore beda zachecac ludzi do bycia investygatorami
 
+# Quick click report
+
+# Games to train soldiers
+
+# Meetings to people who gathers most points
+
 # De Gobierno
 * http://caravanas.edomex.gob.mx/node/273#:~:text=Deber%C3%A1%20comunicarse%20a%20la%20Comisi%C3%B3n,B%C3%BAsqueda%20de%20Personas%20del%20Edom%C3%A9x.
 
