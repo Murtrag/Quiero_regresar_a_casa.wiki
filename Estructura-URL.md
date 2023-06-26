@@ -1,14 +1,14 @@
 # URL Structure
 Below is a list of available URLs in the project:
 
-# Backend URLs:
-* Admin view
+## Backend URLs:
+* **Admin view**
 
 URL: /admin/
 
 Description: URL for the admin view.
 
-* API authentication view
+* **API authentication view**
 
 URL: /api-auth/
 
@@ -20,31 +20,31 @@ URL: /authentication/token/
 
 Description: URL to obtain a token.
 
-* API to refresh token
+* **API to refresh token**
 
 URL: /authentication/token/refresh/
 
 Description: URL to refresh a token.
 
-* Token API logout view
+* **Token API logout view**
 
 URL: /authentication/logout/
 
 Description: URL for logging out from the session.
 
-* Missing person API
+* **Missing person API**
 
 URL: /missing-person/
 
 Description: URL for the missing person API.
 
-* Basic API
+* **Basic API**
 
 URL: /
 
 Description: URL for the basic API.
 
-* User API
+* **User API**
 
 URL: /profile/
 
@@ -54,7 +54,7 @@ Parameters:
 
 <int:pk>: User identifier.
 
-* Footer API
+* **Footer API**
 
 URL: /footer/<str:country__country_code>/<str:language__country_code>/
 
@@ -66,7 +66,7 @@ Parameters:
 
 <str:language__country_code>: Language code.
 
-* Motto API
+* **Motto API**
 
 URL: /motto/<str:language__country_code>/
 
@@ -76,7 +76,7 @@ Parameters:
 
 <str:language__country_code>: Language code.
 
-* Nav bar API
+* **Nav bar API**
 
 URL: /nav-bar/<str:country__country_code>/<str:language__country_code>/
 
@@ -88,15 +88,15 @@ Parameters:
 
 <str:language__country_code>: Language code.
 
-Frontend URLs:
+## Frontend URLs:
 
-* Core URLs
+* **Core URLs**
 
 backendURL: http://83.128.215.51:81/
 
 frontendURL: http://quiero-regresar.mx/
 
-* Articles URLs
+* **Articles URLs**
 
 b_backArticleDetailURL({category, country, language, pk})
 
