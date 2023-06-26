@@ -21,7 +21,7 @@
 `docker-compose -f frontend/docker-compose.prod.yaml up --detach`
 
 
-# Starting database
+## Starting database
 
 * **Dev container**
 
