@@ -33,5 +33,10 @@
 
 
 # Debuging Containers
+Start session
+`docker exec -it <container_name> bash`
+
+Watch logs
+`docker logs -f <container_name>`
 
 
