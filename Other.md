@@ -8,3 +8,13 @@ Download from server
 DB Backup
 
 `cp ~/www/Quiero_regresar_a_casa/backend/main/main/db.sqlite3 ~/db_backups/db.sqlite3.<number>`
+
+NPM
+
+Install dependencies
+
+`npm run install`
+
+Build production version
+
+`npm run build`
