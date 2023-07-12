@@ -14,11 +14,11 @@
 
 * **Dev container**
 
-`docker-compose -f frontend/docker-compose.yaml up`
+`docker-compose -f backend/docker-compose.yaml up`
 
 * **Prod container**
 
-`docker-compose -f frontend/docker-compose.prod.yaml up --detach`
+`docker-compose -f backend/docker-compose.prod.yaml up --detach`
 
 
 ## Starting database
