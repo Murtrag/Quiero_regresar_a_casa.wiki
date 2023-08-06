@@ -1,3 +1,6 @@
+# Memorial Page
+Page created for those who didn't find the way back to home, to honor them and their suffer.
+
 # Sistema de importancia
 Algo que va a causar un orden de las posiciones, que cuando hay muchas donaciones  y muchas entregas esta posicion deberia ser mas alto en la lista y porque? Porque familia y amigos trabajan para encontrar esa persona, trabajan significa tambien que mejoran la pobularidad de nuestra pagina.
 
