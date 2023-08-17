@@ -15,6 +15,8 @@
 ## Blocks
 
 ### Info block
+![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/18c79090-2d15-4e60-b65c-ba8721117057)
+
 ```
 <InfoBlock>
     <title>title</title>
@@ -23,6 +25,8 @@
 ```
 
 ### Success block
+![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/4b8c0e74-53ca-418c-80fe-ef7912b1f4c7)
+
 ```
 <SuccessBlock>
     <title>title</title>
@@ -31,6 +35,8 @@
 ```
 
 ### Warning block
+![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/78398532-8bf0-4e90-92c6-c151a2c3b75b)
+
 ```
 <WarningBlock>
     <title>title</title>
@@ -39,6 +45,8 @@
 ```
 
 ### Danger block
+![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/84fddce5-eded-4aa7-b512-f65efe9e0319)
+
 ```
 <DangerBlock>
     <title>title</title>
@@ -47,6 +55,8 @@
 ```
 
 ## ArtFooter
+![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/17536705-d557-47a6-ac1c-ff19284abfa4)
+
 ```
 <ArtFooter version="21.08.2022" />
 ```
@@ -55,5 +65,7 @@
 ### Counters
 
 ### Info
+![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/ef8a3ac9-f2f3-4f19-9932-5d9f1d2b1969)
+
 
 ### Globe
