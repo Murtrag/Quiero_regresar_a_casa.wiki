@@ -73,6 +73,7 @@
 ```
 ### Info
 ![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/ef8a3ac9-f2f3-4f19-9932-5d9f1d2b1969)
+```
 <Information>
         <CardFront icon = "add_moderator">
                 <Title>Tips De Seguridad</Title>
@@ -124,6 +125,7 @@
                 </Item>
         </Items>
 </Information>
+```
 
 
 ### Globe
