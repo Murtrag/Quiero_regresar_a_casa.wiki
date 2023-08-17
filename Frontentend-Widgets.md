@@ -63,7 +63,14 @@
 
 
 ### Counters
-
+```
+<Counters
+	first =       '["625", "2021", "número de secuestros en 2021"]'
+	second = '["831", "2020", "número de secuestros en 2020"]'
+	third =      '["1323", "2019", "número de secuestros en 2019"]'
+	>
+</Counters>
+```
 ### Info
 ![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/ef8a3ac9-f2f3-4f19-9932-5d9f1d2b1969)
 
