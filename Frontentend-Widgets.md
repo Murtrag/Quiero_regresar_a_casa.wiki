@@ -1,4 +1,6 @@
 ## Carousel
+Size of the carousel can be easily limited with 
+`<div className="col-md-6 mx-auto"> `
 ```
 <Carousel>
     <item>
