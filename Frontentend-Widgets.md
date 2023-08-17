@@ -73,6 +73,57 @@
 ```
 ### Info
 ![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/ef8a3ac9-f2f3-4f19-9932-5d9f1d2b1969)
+<Information>
+        <CardFront icon = "add_moderator">
+                <Title>Tips De Seguridad</Title>
+                <Description>
+                      Para prevenir un secuestro
+               </Description>
+        </CardFront> 
+        <CardReverse icon = "local_phone">
+                        <Title>Telefónos</Title>
+                        <Description>
+                               <ul>
+                                         <li>911 - EMERGENCIAS</li>
+                                         <li>089 - DENUNCIA ANÓNIMA</li>
+                               </ul>
+                        </Description>
+        </CardReverse>
+        <Items> 
+                <Item icon="visibility" >
+                     <title>MANTENTE SIEMPRE</title>
+                     <desc>atento y examina a detalle tu entorno; observa que no haya personas con actitud sospechosa.</desc>
+                </Item>
+                <Item icon="phone_link_erase" >
+                     <title>NUNCA PROPPORCIONES</title>
+                     <desc>datos personales a ningún desconocido.</desc>
+                </Item>
+                <Item icon="paid" >
+                     <title>NO SEAS OSTENTOSO</title>
+                     <desc>ni hagas públicos tus logros financieros.</desc>
+                </Item>
+                <Item icon="fork_left" >
+                     <title>CAMBIA CONTINUAMENTE</title>
+                     <desc>las rutas de traslado.</desc>
+                </Item>
+                <Item icon="wallet" >
+                     <title>EVITA TRAER</title>
+                     <desc>consigos altas sumas de dinero, así como tarjetas bancarías.</desc>
+                </Item>
+                <Item icon="taxi_alert" >
+                     <title>EVITA UTILIZAR</title>
+                     <desc>vehículos que llamen la atención.</desc>
+                </Item>
+                <Item icon="location_disabled" >
+                     <title>EVITA ZONAS</title>
+                     <desc>de riesgo y que no conozcas.</desc>
+                </Item>
+                <Item icon="checkroom" >
+                     <title>USA PRENDAS</title>
+                     <desc>poco llamativas, tratando que sean comunes en lugares concurridos.</desc>
+                </Item>
+        </Items>
+</Information>
 
 
 ### Globe
