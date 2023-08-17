@@ -63,6 +63,8 @@
 
 
 ### Counters
+![image](https://github.com/Murtrag/Quiero_regresar_a_casa/assets/19934843/4a556353-786b-4c45-8411-591e9a3d4dc7)
+
 ```
 <Counters
 	first =       '["625", "2021", "número de secuestros en 2021"]'
