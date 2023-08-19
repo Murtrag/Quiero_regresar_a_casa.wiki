@@ -61,3 +61,7 @@ https://dietpi.com/#downloadinfo
 `# docker-compose -f frontend/docker-compose.yaml up --detach`
 
 `# docker-compose -f database/docker-compose.yaml up --detach`
+
+
+
+# OS upgrade
