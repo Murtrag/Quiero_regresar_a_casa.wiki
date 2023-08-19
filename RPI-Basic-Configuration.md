@@ -52,6 +52,8 @@ https://dietpi.com/#downloadinfo
 
 `git clone git@github.com:Murtrag/Quiero_regresar_a_casa.git`
 
+`cd Quiero_regresar_a_casa/`
+
 `git checkout master`
 
 `# export DOCKER_CLIENT_TIMEOUT=1200  # timeout if docker container is installing for too long time`
