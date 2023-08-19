@@ -1,3 +1,10 @@
+# Step 0 (OS install)
+As a superuser run `balenaEtcher-1.10.0-x64.AppImage`
+
+Download DietPi from:
+https://dietpi.com/#downloadinfo
+
+
 # Step 1
 
 `create user`
