@@ -18,6 +18,8 @@ https://dietpi.com/#downloadinfo
 
 `su murtrag`
 
+`cd`
+
 `sudo apt remove nano`
 
 `sudo apt install vim`
