@@ -66,6 +66,10 @@ https://dietpi.com/#downloadinfo
 
 `# docker-compose -f database/docker-compose.yaml up --detach`
 
+# Step 3
+
+`sudo apt install rsync`
+
 
 
 # OS upgrade
