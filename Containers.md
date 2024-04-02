@@ -42,4 +42,27 @@
 
 `docker logs -f <container_name>`
 
+# Update frontend build
+
+## Host:
+
+`npm run build`
+
+`git add -A`
+
+`git commit -m "Update build"`
+
+`git push ...`
+
+
+
+## Server:
+
+
+`git pull ...`
+
+`docker-compose -f frontend/docker-compose.yaml down`
+
+`docker-compose -f frontend/docker-compose.prod.yaml up --build --detach`
+
 
